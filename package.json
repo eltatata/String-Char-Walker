@@ -1,0 +1,24 @@
+{
+  "name": "string-char-walker",
+  "version": "1.0.0",
+  "description": "Library to walk through strings and print or process each character, with unicode support (emojis, accents).",
+  "main": "lib/stringWalker.js",
+  "exports": {
+    ".": "./lib/stringWalker.js"
+  },
+  "files": [
+    "lib/"
+  ],
+  "scripts": {
+    "demo": "node index.js"
+  },
+  "keywords": [
+    "string",
+    "characters",
+    "iterate",
+    "walk",
+    "unicode"
+  ],
+  "license": "MIT",
+  "type": "commonjs"
+}
